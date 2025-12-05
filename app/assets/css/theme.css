@@ -1,0 +1,104 @@
+:root {
+  --aquamarine-50: #c2fdee;
+  --aquamarine-100: #84fbe2;
+  --aquamarine-200: #5fecd1;
+  --aquamarine-300: #54d3ba;
+  --aquamarine-400: #48b7a2;
+  --aquamarine-500: #3b9a87;
+  --aquamarine-600: #2e7b6d;
+  --aquamarine-700: #215d51;
+  --aquamarine-800: #143f37;
+  --aquamarine-900: #07221d;
+  --aquamarine-950: #031410;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+  min-height: 100vh;
+}
+
+a,
+.nav-link,
+.navbar-brand,
+.list-group-item a {
+  color: var(--aquamarine-700);
+}
+
+a:hover,
+.nav-link:hover,
+.navbar-brand:hover,
+.list-group-item a:hover {
+  color: var(--aquamarine-900);
+}
+
+.navbar {
+  background: var(--aquamarine-700);
+}
+
+.navbar-brand {
+  color: var(--aquamarine-50);
+}
+
+.nav-link {
+  color: var(--aquamarine-50);
+}
+
+.nav-link.active,
+.nav-link:focus,
+.nav-link.router-link-active {
+  color: var(--aquamarine-50);
+  font-weight: 700;
+}
+
+.container {
+  background: #ffffff;
+  border-radius: 12px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #000000;
+}
+
+p {
+  color: #000000;
+}
+
+.table {
+  color: #000000;
+}
+
+.table > :not(caption) > * > * {
+  border-color: transparent;
+}
+
+.table thead {
+  background: var(--aquamarine-50);
+}
+
+.table tbody tr {
+  background: #ffffff;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  --bs-table-accent-bg: var(--aquamarine-50);
+  color: var(--aquamarine-900);
+}
+
+.list-group-item {
+  background: #ffffff;
+  border-color: transparent;
+  color: var(--aquamarine-800);
+}
+
+.list-group-item + .list-group-item {
+  border-top-color: transparent;
+}
+
+.d-flex.gap-3 a {
+  color: var(--aquamarine-600);
+  font-weight: 600;
+}
